@@ -2,12 +2,12 @@
 #include "SDL.h"
 #include <stdexcept>
 
-class window
+class Window
 {
 	SDL_Window* ptr_;
 public:
 
-	window() {
+	Window() {
 		ptr_ = SDL_CreateWindow("Base", 0, 0, 0, 0, SDL_WindowFlags::SDL_WINDOW_RESIZABLE);
 		if (ptr_ == nullptr)
 		{
@@ -20,6 +20,6 @@ public:
 		return ptr_;
 	};
 
-	~window() noexcept { SDL_DestroyWindow(ptr_); }
+	~Window() noexcept { SDL_DestroyWindow(ptr_); }
 };
 
