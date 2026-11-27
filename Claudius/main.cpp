@@ -30,7 +30,7 @@ bool ResourceManager::LoadImageFromFile(Image& image, const std::string &filePat
 	auto it = impl.textures.begin();
 	unsigned int index = 0;
 
-	while (it != impl.textures.end())
+	while (it != impl.textures.end()) //TODO should be find_if algorithm
 	{
 		if ((*it).first == filePath)
 		{
@@ -217,8 +217,7 @@ int main()
 		SDL_Delay(1000 / 20); //<- "Framerate".
 	}
 
-	SDL_DestroyRenderer(renderer);
-	SDL_DestroyWindow(window);
 
+	SDL_DestroyRenderer(renderer);
 	return 0;
 }
