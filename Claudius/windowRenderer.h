@@ -8,7 +8,7 @@ class Renderer
 public:
 	
 
-	Renderer(Window w){
+	Renderer(const Window& w){
 		renderer = SDL_CreateRenderer(w.getPtr_(), -1, SDL_RendererFlags::SDL_RENDERER_ACCELERATED);
 		if (renderer == nullptr)
 		{

@@ -8,14 +8,14 @@ class Window
 public:
 
 	Window() {
-		ptr_ = SDL_CreateWindow("Base", 0, 0, 0, 0, SDL_WindowFlags::SDL_WINDOW_RESIZABLE);
+		ptr_ = SDL_CreateWindow("Base", 0, 0, 500, 500, SDL_WindowFlags::SDL_WINDOW_RESIZABLE);
 		if (ptr_ == nullptr)
 		{
 			throw std::runtime_error(SDL_GetError());
 		}
 	};
 
-	SDL_Window* getPtr_() {
+	SDL_Window* getPtr_() const noexcept {
 	
 		return ptr_;
 	};
