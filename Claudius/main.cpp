@@ -101,6 +101,7 @@ int main()
 	auto rend = Renderer(wind);
 
 	bool running = true;
+	constexpr int framerate = 1000 / 20;
 	
 	RenderManager renderManager;
 	ResourceImpl resourceImpl(rend.get());
@@ -167,7 +168,7 @@ int main()
 		}
 		SDL_RenderPresent(rend.get());
 		renderManager.Clear();
-		SDL_Delay(1000 / 20); //<- "Framerate".
+		SDL_Delay(framerate); //<- "Framerate".
 	}
 	return 0;
 }
