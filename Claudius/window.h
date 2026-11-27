@@ -15,6 +15,11 @@ public:
 		}
 	};
 
+	SDL_Window* getPtr_() {
+	
+		return ptr_;
+	};
+
 	~window() noexcept { SDL_DestroyWindow(ptr_); }
 };
 
