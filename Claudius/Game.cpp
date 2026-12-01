@@ -25,13 +25,6 @@ bool Game::Enter(int& width, int& height, std::string& title)
 
 void Game::Update(double dt)
 {
-	// dt means delta time.
-	// timer += dt; <- check Game.h
-	// if (timer > updateInterval)
-	//{
-	// update snake movement
-	// timer = 0.0f; or timer -= updateInterval;
-	//}
 
 	playerOne.Update(dt);
 

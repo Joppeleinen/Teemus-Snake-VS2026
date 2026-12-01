@@ -34,7 +34,6 @@ struct ResourceImpl
 struct RenderImpl
 {
 	SDL_Renderer* renderer;
-
 };
 
 void RenderManager::Render(const Sprite& sprite, const Transform& trans)
