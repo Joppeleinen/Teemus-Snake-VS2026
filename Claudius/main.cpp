@@ -98,7 +98,7 @@ KeyCode TranslateKeyCode(SDL_Keycode code)
 int main()
 {
 	SDLHandler sdlHandler(SDL_INIT_VIDEO | SDL_INIT_EVENTS | SDL_INIT_TIMER);
-	auto wind = Window();
+	auto wind = Window("base", 0, 0, 500, 500, SDL_WINDOW_RESIZABLE);
 	auto rend = Renderer(wind);
 
 	bool running = true;

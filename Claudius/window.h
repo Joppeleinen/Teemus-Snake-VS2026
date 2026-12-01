@@ -1,14 +1,15 @@
 #pragma once
 #include "SDL.h"
 #include <stdexcept>
+#include  <string>
 
 class Window
 {
 	SDL_Window* ptr_;
 public:
 
-	Window() { //TODO: make it a custom ctor 
-		ptr_ = SDL_CreateWindow("Base", 0, 0, 500, 500, SDL_WindowFlags::SDL_WINDOW_RESIZABLE);
+	Window(std::string title, int x, int y, int w, int h, Uint32 flags) {
+		ptr_ = SDL_CreateWindow(title.c_str(), x, y, w, h, flags);
 		if (ptr_ == nullptr)
 		{
 			throw std::runtime_error(SDL_GetError());
