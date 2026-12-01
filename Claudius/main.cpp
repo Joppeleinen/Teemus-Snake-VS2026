@@ -7,6 +7,7 @@
 #include "Image.h"
 #include "window.h"
 #include "windowRenderer.h"
+#include "SDLHandler.hpp"
 // 
 
 
@@ -96,6 +97,7 @@ KeyCode TranslateKeyCode(SDL_Keycode code)
 
 int main()
 {
+	SDLHandler();
 	auto wind = Window();
 	auto rend = Renderer(wind);
 
