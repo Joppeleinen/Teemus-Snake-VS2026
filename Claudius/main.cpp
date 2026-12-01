@@ -6,7 +6,7 @@
 #include "Transform.h"
 #include "Image.h"
 #include "window.h"
-#include "windowRenderer.h"
+#include "Renderer.h"
 #include "SDLHandler.hpp"
 // 
 
@@ -97,7 +97,7 @@ KeyCode TranslateKeyCode(SDL_Keycode code)
 
 int main()
 {
-	SDLHandler();
+	SDLHandler sdlHandler(SDL_INIT_VIDEO | SDL_INIT_EVENTS | SDL_INIT_TIMER);
 	auto wind = Window();
 	auto rend = Renderer(wind);
 

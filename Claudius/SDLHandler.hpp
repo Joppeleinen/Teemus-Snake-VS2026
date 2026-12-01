@@ -4,9 +4,9 @@
 class SDLHandler
 {
 public:
-	SDLHandler()
+	SDLHandler(unsigned int flags)
 	{
-		if (SDL_Init(SDL_INIT_EVERYTHING) != 0)
+		if (SDL_Init(flags) != 0)
 		{
 			throw std::runtime_error(SDL_GetError());
 		}
@@ -18,4 +18,6 @@ public:
 	
 	SDLHandler(const SDLHandler&) = delete;
 	SDLHandler& operator=(const SDLHandler&) = delete;
+	SDLHandler(const SDLHandler&&) = delete;
+	SDLHandler& operator=(const SDLHandler&&) = delete;
 };

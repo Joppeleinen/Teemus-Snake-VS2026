@@ -7,7 +7,7 @@ class Window
 	SDL_Window* ptr_;
 public:
 
-	Window() {
+	Window() { //TODO: make it a custom ctor 
 		ptr_ = SDL_CreateWindow("Base", 0, 0, 500, 500, SDL_WindowFlags::SDL_WINDOW_RESIZABLE);
 		if (ptr_ == nullptr)
 		{
