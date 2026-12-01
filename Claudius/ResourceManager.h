@@ -2,8 +2,6 @@
 
 #include <string>
 
-struct Image;
-struct Sound;
 struct ResourceImpl;
 
 struct ResourceManager
