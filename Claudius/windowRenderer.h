@@ -16,7 +16,7 @@ public:
 		}
 	};
 
-	SDL_Renderer* get() {
+	SDL_Renderer* get() const noexcept {
 		return renderer;
 	};
 
