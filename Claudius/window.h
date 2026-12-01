@@ -22,5 +22,10 @@ public:
 	};
 
 	~Window() noexcept { SDL_DestroyWindow(ptr_); }
+
+	Window(const Window&) = delete;
+	Window& operator=(const Window&) = delete;
+	Window(const Window&&) = delete;
+	Window& operator=(const Window&&) = delete;
 };
 

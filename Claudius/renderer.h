@@ -20,5 +20,11 @@ public:
 
 	~Renderer() noexcept { SDL_DestroyRenderer(renderer); };
 
+	Renderer(const Renderer&) = delete;
+	Renderer& operator=(const Renderer&) = delete;
+	Renderer(const Renderer&&) = delete;
+	Renderer& operator=(const Renderer&&) = delete;
+
 };
+
 
