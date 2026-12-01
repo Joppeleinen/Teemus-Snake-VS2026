@@ -102,7 +102,7 @@ int main()
 	auto rend = Renderer(wind);
 
 	bool running = true;
-	static constexpr int framerate = 1000 / 20;
+	constexpr int framerate = 1000 / 20;
 	
 	RenderManager renderManager;
 	ResourceImpl resourceImpl(rend.get());
