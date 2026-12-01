@@ -10,6 +10,10 @@ struct ResourceManager
 {
 	ResourceManager(ResourceImpl& impl) : impl(impl) {};
 	~ResourceManager() {};
+
+	ResourceManager(const ResourceManager&) = delete;
+	ResourceManager& operator=(const ResourceManager&) = delete;
+
 private:
 	ResourceImpl& impl;
 };
