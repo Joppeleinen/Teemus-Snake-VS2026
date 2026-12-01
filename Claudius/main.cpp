@@ -116,7 +116,7 @@ int main()
 	SDL_SetWindowTitle(wind.getPtr_(), title.c_str());
 	SDL_SetWindowPosition(wind.getPtr_(), SDL_WINDOWPOS_CENTERED, SDL_WINDOWPOS_CENTERED);
 	
-	float dt = 1.0f / 60.0f; 
+	const float dt = 1.0f / 60.0f; 
 	while (running)
 	{
 		SDL_Event e;
